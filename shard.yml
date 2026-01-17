@@ -1,0 +1,6 @@
+name: ordered_task_group
+version: 0.1.0
+
+crystal: '>= 1.18.2'
+
+license: MIT
